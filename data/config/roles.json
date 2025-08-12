@@ -1,0 +1,18 @@
+{
+  "roles": [
+    {
+      "id": "planner",
+      "name": "Planner",
+      "allowed_tools": ["search", "plan_writer"],
+      "data_scopes": ["shared_memory.read", "snapshot.read"],
+      "write_scopes": ["plans.write", "events.emit"]
+    },
+    {
+      "id": "executor",
+      "name": "Executor",
+      "allowed_tools": ["http_request", "notifier"],
+      "data_scopes": ["shared_memory.read", "snapshot.read"],
+      "write_scopes": ["tasks.write", "shared_memory.write", "events.emit"]
+    }
+  ]
+}

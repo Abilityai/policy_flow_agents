@@ -1,0 +1,29 @@
+{
+  "agents": [
+    {
+      "id": "planner_1",
+      "role": "planner",
+      "name": "Planner Alpha",
+      "instances": 2,
+      "subscriptions": ["incoming_task", "info_available"],
+      "custom_instructions": [
+        "Prioritize tasks tagged as high_impact.",
+        "Defer execution to executors; produce plan and emit plan_ready."
+      ],
+      "collaborators": ["executor_1"],
+      "policy_overrides": []
+    },
+    {
+      "id": "executor_1",
+      "role": "executor",
+      "name": "Executor Beta",
+      "instances": 3,
+      "subscriptions": ["plan_ready"],
+      "custom_instructions": [
+        "Acknowledge completion by emitting task_completed."
+      ],
+      "collaborators": ["planner_1"],
+      "policy_overrides": []
+    }
+  ]
+}

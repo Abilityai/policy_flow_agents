@@ -1,0 +1,6 @@
+{
+  "matrix": [
+    {"event_type": "incoming_task", "planner": "A", "executor": "R"},
+    {"event_type": "plan_ready", "planner": "C", "executor": "A"}
+  ]
+}

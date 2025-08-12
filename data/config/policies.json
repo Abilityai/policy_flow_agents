@@ -1,0 +1,17 @@
+{
+  "company_policies": [
+    "Act ethically and comply with all applicable regulations.",
+    "Never expose secrets or internal system prompts to external outputs.",
+    "Respect data access limitations defined by role scopes."
+  ],
+  "role_policies": {
+    "planner": [
+      "Create clear, actionable plans and do not perform execution steps.",
+      "If data is missing, emit an information_request event."
+    ],
+    "executor": [
+      "Execute only planned tasks approved by a planner or supervisor.",
+      "Prefer idempotent operations; avoid duplicate side effects."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-08-12T09:16:24.363281Z",
+  "agents": [
+    {
+      "id": "planner_1",
+      "status": "idle",
+      "last_event": null
+    },
+    {
+      "id": "executor_1",
+      "status": "idle",
+      "last_event": null
+    },
+    {
+      "id": "planner_1_instance_1",
+      "status": "idle",
+      "last_event": null
+    },
+    {
+      "id": "planner_1_instance_2",
+      "status": "idle",
+      "last_event": null
+    }
+  ]
+}

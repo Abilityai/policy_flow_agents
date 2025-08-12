@@ -1,0 +1,2 @@
+{"timestamp": "2025-08-11T20:59:06.183704Z", "agent_id": "planner_1", "event_id": "evt_aafbf007", "error": "Execution error: Invalid JSON response from LLM: Expecting property name enclosed in double quotes: line 143 column 25 (char 6120)", "level": "error"}
+{"timestamp": "2025-08-11T20:59:55.859528Z", "agent_id": "planner_1", "event_id": "evt_701117f4", "error": "Execution error: Invalid JSON response from LLM: Unterminated string starting at: line 64 column 33 (char 3846)", "level": "error"}

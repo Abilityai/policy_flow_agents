@@ -1,0 +1,28 @@
+{
+  "tools": [
+    {
+      "id": "search",
+      "type": "langchain_tool",
+      "description": "Lightweight search over internal documents",
+      "params_schema": {"query": "string"}
+    },
+    {
+      "id": "plan_writer",
+      "type": "langchain_tool",
+      "description": "Writes plans to shared memory",
+      "params_schema": {"plan": "string"}
+    },
+    {
+      "id": "http_request",
+      "type": "langchain_tool",
+      "description": "Makes HTTP requests",
+      "params_schema": {"method": "string", "url": "string", "body": "object"}
+    },
+    {
+      "id": "notifier",
+      "type": "langchain_tool",
+      "description": "Sends notifications to a mock channel",
+      "params_schema": {"message": "string"}
+    }
+  ]
+}
